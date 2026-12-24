@@ -25,3 +25,30 @@ Raw Clips (Inbox)
            └──► FFmpeg Stream-Copy Stitch + 48kHz Audio Extract
                    └──► Lightweight Proxy Video for Transcript (YouTube Data API)
                            └──► Color Tuning Studio & Final Render (Local)
+```
+
+---
+
+## Tech Stack
+
+- **OS:** Linux (local desktop)
+- **Backend:** Python 3, Flask
+- **Media Processing:** FFmpeg
+- **APIs & AI:** YouTube Data API v3 (OAuth 2.0), Gemini AI
+- **Frontend:** Vanilla HTML, CSS, JavaScript
+
+---
+
+## Privacy & Security
+
+- **Single-owner personal use:** Designed and operated exclusively by its owner.
+- **Local-first processing:** All source footage, audio, and renders stay on the owner's local machine.
+- **No data sharing:** Google OAuth credentials are stored locally and never shared with third parties. Usage adheres to the [Google API Services User Data Policy](https://developers.google.com/terms/api-services-user-data-policy).
+
+---
+
+## Links
+
+- **Homepage:** https://adswithmonir.github.io/waz-editor/
+- **Privacy Policy:** https://adswithmonir.github.io/waz-editor/privacy.html
+- **Contact:** [darululommoinulislammadrasha@gmail.com](mailto:darululommoinulislammadrasha@gmail.com)
