@@ -51,4 +51,4 @@ Raw Clips (Inbox)
 
 - **Homepage:** https://adswithmonir.github.io/waz-editor/
 - **Privacy Policy:** https://adswithmonir.github.io/waz-editor/privacy.html
-- **Contact:** [darululommoinulislammadrasha@gmail.com](mailto:darululommoinulislammadrasha@gmail.com)
+- **Contact:** Via [GitHub Issues](https://github.com/adswithmonir/waz-editor/issues)
